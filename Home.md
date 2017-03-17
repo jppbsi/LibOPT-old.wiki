@@ -1,7 +1,7 @@
-Welcome to the LibOPT wiki!
+Welcome to the LibOPT-old wiki!
 
 
-LibOPT is a library to the development of meta-heuristic-based optimization techniques in C language. Currently, it contais the following techniques:
+LibOPT-old is a library to the development of meta-heuristic-based optimization techniques in C language. Currently, it contains the following techniques:
 * Harmony Search
     1. Naïve Harmony Search (HS)
     2. Improved Harmony Search (IHS)
